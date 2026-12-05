@@ -29,6 +29,7 @@ def vnd(
     init="wmdd",
     max_iter_per_nh=None,
     seed=None,
+    initial_sol=None,
 ):
     """
     Variable Neighborhood Descent (VND) pour le problème SMTWTP.
